@@ -12,9 +12,9 @@ export function SiteHeader() {
 
   return (
     <header className="site-header">
-      <Link href="/" className="brand" aria-label="Nivasa home" onClick={() => setMenuOpen(false)}>
+      <Link href="/" className="brand" aria-label="Real Estate home" onClick={() => setMenuOpen(false)}>
         <span className="brand-symbol"><Building2 size={19} strokeWidth={1.7} /></span>
-        <span>nivasa<span className="brand-period">.</span></span>
+        <span>Real Estate<span className="brand-period">.</span></span>
       </Link>
 
       <button

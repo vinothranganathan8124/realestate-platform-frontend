@@ -43,7 +43,7 @@ export function AuthForm({ mode }: { mode: "login" | "register" }) {
     } catch (error) { toast.error(apiError(error)); }
   });
 
-  if (complete) return <div className="auth-complete" role="status"><span className="auth-complete-icon">✓</span><h2>{isRegister ? "Your account is ready." : "Welcome back."}</h2><p>You are signed in to Nivasa.</p><Link className="button button-dark" href="/dashboard">Continue to workspace <ArrowRight size={16} /></Link></div>;
+  if (complete) return <div className="auth-complete" role="status"><span className="auth-complete-icon">✓</span><h2>{isRegister ? "Your account is ready." : "Welcome back."}</h2><p>You are signed in to Real Estate.</p><Link className="button button-dark" href="/dashboard">Continue to workspace <ArrowRight size={16} /></Link></div>;
 
   return <form className="auth-form" onSubmit={onSubmit} noValidate>
     {isRegister && <label>Full name<input autoComplete="name" {...register("name")} placeholder="Your name" />{errors.name && <small className="field-error">{errors.name.message}</small>}</label>}

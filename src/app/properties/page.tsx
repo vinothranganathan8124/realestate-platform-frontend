@@ -40,7 +40,7 @@ function PropertiesContent() {
   }
 
   return <main className="app-page">
-    <header className="app-page-header"><Link href="/" className="brand"><span className="brand-symbol">N</span><span>nivasa<span className="brand-period">.</span></span></Link><nav><Link href="/">Home</Link><Link href="/properties" className="current">Explore homes</Link><OwnerWorkspaceLink /></nav><Link className="button button-outline" href="/login">Sign in</Link></header>
+    <header className="app-page-header"><Link href="/" className="brand"><span className="brand-symbol">N</span><span>Real Estate<span className="brand-period">.</span></span></Link><nav><Link href="/">Home</Link><Link href="/properties" className="current">Explore homes</Link><OwnerWorkspaceLink /></nav><Link className="button button-outline" href="/login">Sign in</Link></header>
     <section className="results-hero"><div><p className="eyebrow"><span className="eyebrow-dot" /> YOUR NEXT PLACE</p><h1>Homes worth<br /><em>coming home to.</em></h1><p>Explore places with the details that make a home feel like yours.</p></div><div className="results-hero-art" /></section>
     <section className="results-layout">
       <FilterDrawer><aside className="filter-panel"><div className="filter-title"><span><SlidersHorizontal size={16} /> Refine your search</span><Link href="/properties">Clear</Link></div><form action="/properties" method="get" className="filter-form">

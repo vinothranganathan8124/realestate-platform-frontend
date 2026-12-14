@@ -9,17 +9,17 @@ import { ToastNotifications } from "@/components/notifications/toast-notificatio
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
   title: {
-    default: "Nivasa — Find a place to belong",
-    template: "%s | Nivasa",
+    default: "Real Estate — Find a place to belong",
+    template: "%s | Real Estate",
   },
   description:
-    "Find a place that feels like you. Explore homes to buy or rent with Nivasa.",
+    "Find a place that feels like you. Explore homes to buy or rent with Real Estate.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
-    siteName: "Nivasa",
-    title: "Nivasa — Find a place to belong",
-    description: "Find a place that feels like you. Explore homes to buy or rent with Nivasa.",
+    siteName: "Real Estate",
+    title: "Real Estate — Find a place to belong",
+    description: "Find a place that feels like you. Explore homes to buy or rent with Real Estate.",
   },
 };
 

@@ -37,7 +37,7 @@ export function DashboardShell({ children }: { children: ReactNode }) {
   if (user.role !== "owner") {
     return (
       <main className="forbidden-page" role="alert">
-        <Link className="brand forbidden-brand" href="/"><span className="brand-symbol"><Building2 size={18} /></span><span>nivasa<span className="brand-period">.</span></span></Link>
+        <Link className="brand forbidden-brand" href="/"><span className="brand-symbol"><Building2 size={18} /></span><span>Real Estate<span className="brand-period">.</span></span></Link>
         <section className="forbidden-card">
           <span className="forbidden-code">403 <span>ACCESS RESTRICTED</span></span>
           <span className="forbidden-icon"><Building2 size={24} /></span>
@@ -54,7 +54,7 @@ export function DashboardShell({ children }: { children: ReactNode }) {
   return (
     <div className="dashboard-shell">
       <aside className="dashboard-sidebar">
-        <Link className="brand dashboard-brand" href="/"><span className="brand-symbol"><Building2 size={18} /></span><span>nivasa<span className="brand-period">.</span></span></Link>
+        <Link className="brand dashboard-brand" href="/"><span className="brand-symbol"><Building2 size={18} /></span><span>Real Estate<span className="brand-period">.</span></span></Link>
         <div className="sidebar-label">WORKSPACE</div>
         <nav className="sidebar-nav" aria-label="Dashboard navigation">
           {navItems.map(({ href, label, icon: Icon }) => {
@@ -69,7 +69,7 @@ export function DashboardShell({ children }: { children: ReactNode }) {
         <Link className="sidebar-create" href="/dashboard/properties/create"><Plus size={16} /> Add a property</Link>
         <div className="sidebar-bottom">
           <div className="dashboard-user"><span className="user-avatar">{(user?.name ?? "User").split(" ").map((part) => part[0]).join("")}</span><span><strong>{user?.name ?? "User"}</strong><small>{user?.role === "buyer" ? "Home seeker" : "Property owner"}</small></span><ChevronDown size={15} /></div>
-          <Link className="back-home" href="/"><ArrowLeft size={15} /> Back to Nivasa</Link>
+          <Link className="back-home" href="/"><ArrowLeft size={15} /> Back to Real Estate</Link>
           {user && <button className="back-home signout-link" onClick={signOut} type="button">Sign out</button>}
         </div>
       </aside>

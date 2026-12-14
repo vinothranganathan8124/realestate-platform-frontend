@@ -9,5 +9,5 @@ export default function DashboardLayout({ children }: { children: ReactNode }) {
 }
 
 function DashboardFallback() {
-  return <div className="dashboard-shell"><aside className="dashboard-sidebar"><div className="brand dashboard-brand">nivasa.</div><span className="dashboard-kicker">LOADING WORKSPACE</span></aside><main className="dashboard-main"><div className="dashboard-content"><div className="dashboard-skeleton" /></div></main></div>;
+  return <div className="dashboard-shell"><aside className="dashboard-sidebar"><div className="brand dashboard-brand">Real Estate</div><span className="dashboard-kicker">LOADING WORKSPACE</span></aside><main className="dashboard-main"><div className="dashboard-content"><div className="dashboard-skeleton" /></div></main></div>;
 }

@@ -161,7 +161,7 @@ export default function Home() {
 
       <section className="promise-section section-pad" aria-labelledby="promise-title">
         <div className="promise-intro">
-          <p className="eyebrow eyebrow-light"><span className="eyebrow-dot" /> THE NIVASA DIFFERENCE</p>
+          <p className="eyebrow eyebrow-light"><span className="eyebrow-dot" /> THE REAL ESTATE DIFFERENCE</p>
           <h2 id="promise-title">A little more<br />peace of <em>mind.</em></h2>
           <p>Finding a home is a big decision. The experience around it should feel simple, considered and yours.</p>
           <Link className="promise-link" href="/properties">Start exploring <ArrowRight size={17} /></Link>
@@ -191,10 +191,10 @@ export default function Home() {
       </section>
 
       <footer className="site-footer">
-        <Link href="/" className="brand footer-brand"><span className="brand-symbol"><Building2 size={18} strokeWidth={1.7} /></span><span>nivasa<span className="brand-period">.</span></span></Link>
+        <Link href="/" className="brand footer-brand"><span className="brand-symbol"><Building2 size={18} strokeWidth={1.7} /></span><span>Real Estate<span className="brand-period">.</span></span></Link>
         <p>Find a place to belong.</p>
         <nav aria-label="Footer navigation"><Link href="/properties">Explore homes</Link><a href="#list-your-property">List your property</a><Link href="/login">Sign in</Link></nav>
-        <span className="footer-copy">© Nivasa. Made for finding home.</span>
+        <span className="footer-copy">© Real Estate. Made for finding home.</span>
       </footer>
     </main>
   );

@@ -9,6 +9,6 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     const timer = window.setTimeout(() => setStore(makeStore()), 0);
     return () => window.clearTimeout(timer);
   }, []);
-  if (!store) return <main className="dashboard-access-check" aria-busy="true"><span className="root-loading-mark">N</span><p>Loading Nivasa…</p></main>;
+  if (!store) return <main className="dashboard-access-check" aria-busy="true"><span className="root-loading-mark">R</span><p>Loading Real Estate…</p></main>;
   return <Provider store={store}>{children}</Provider>;
 }
